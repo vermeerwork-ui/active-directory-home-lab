@@ -3,90 +3,113 @@
 
 ![Windows Server](https://img.shields.io/badge/Windows_Server-2022-0078D4)
 ![Windows 11](https://img.shields.io/badge/Windows_11-Pro-0078D4)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-Lab-183A61)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE)
 ![Status](https://img.shields.io/badge/Project-In_Progress-orange)
 
 ## Project Overview
 
-A hands-on enterprise-style IT home lab built using Windows Server 2022, Windows 11 Pro, and Oracle VirtualBox.
+I developed a virtualized Windows domain environment using Windows Server 2022, Windows 11 Pro, and Oracle VirtualBox to simulate enterprise IT infrastructure.
 
-This project simulates a corporate Windows domain environment to develop and demonstrate practical competencies in IT Helpdesk, Desktop Support, Active Directory administration, networking, and technical troubleshooting.
+The project focuses on centralized identity management, network services, workstation administration, security configuration, and technical troubleshooting.
 
-## Lab Environment
+The initial implementation establishes a functional Active Directory infrastructure, with subsequent phases focusing on security hardening, access management, and endpoint support.
+
+## Infrastructure Environment
 
 | Component | Configuration |
 |---|---|
-| Virtualization Platform | Oracle VirtualBox |
-| Server OS | Windows Server 2022 Standard Evaluation |
+| Hypervisor | Oracle VirtualBox |
+| Server OS | Windows Server 2022 |
 | Client OS | Windows 11 Pro |
 | Domain Controller | DC01 |
-| Client Workstation | WIN11-01 |
+| Workstation | WIN11-01 |
 | Active Directory Domain | corp.example.test |
-| Network | 192.168.56.0/24 |
+| NetBIOS Domain | CORP |
 | Network Type | Host-only |
-| Server IP | 192.168.56.10 |
+| Network Address | 192.168.56.0/24 |
+| Domain Controller IP | 192.168.56.10 |
+| DNS Server | 192.168.56.10 |
+| DHCP Server | 192.168.56.10 |
 
-## Technologies Used
+## Infrastructure Architecture
 
-- Active Directory Domain Services (AD DS)
-- Domain Name System (DNS)
-- Dynamic Host Configuration Protocol (DHCP)
-- Group Policy
-- Windows PowerShell
-- Windows Command Prompt
-- TCP/IP Networking
-- Oracle VirtualBox
+```mermaid
+flowchart TD
+    A["Physical Host - Oracle VirtualBox"]
+    B["Host-only Network - 192.168.56.0/24"]
+    C["DC01 - Windows Server 2022 - 192.168.56.10"]
+    D["WIN11-01 - Windows 11 Pro"]
+    A --> B
+    B --> C
+    B --> D
+    C --> E["Active Directory Domain Services"]
+    C --> F["DNS Server"]
+    C --> G["DHCP Server"]
+    D -. Domain Authentication .-> C
+```
 
-## Project Roadmap
+## Implementation Phases
 
-| Phase | Project | Status |
+| Phase | Implementation | Status |
 |---|---|---|
-| Day 01 | [Active Directory Deployment and Baseline Validation](day-01-pre-hardening/README.md) | Completed |
-| Day 02 | Active Directory Security Hardening | Planned |
-| Day 03 | IT Helpdesk Troubleshooting Scenarios | Planned |
+| 01 | [Active Directory Infrastructure Deployment](01-infrastructure-deployment/README.md) | Completed |
+| 02 | Organizational Units and Identity Management | Planned |
+| 03 | Group Policy and Security Hardening | Planned |
+| 04 | File Sharing and Access Control | Planned |
+| 05 | Windows Endpoint Administration | Planned |
+| 06 | Helpdesk Incident Simulation and Resolution | Planned |
+| 07 | Infrastructure Auditing and Final Validation | Planned |
 
-## Technical Skills Demonstrated
+## Technical Implementation
 
-### Windows and Active Directory Administration
+### Active Directory and Windows Administration
 
-- Windows Server and Windows 11 Pro configuration
-- Active Directory domain deployment
-- Domain user and computer management
-- Workstation domain integration
-- Domain user authentication
-- Computer secure channel validation
+- Active Directory domain and forest deployment
+- Domain controller configuration
+- Domain user account provisioning
+- Windows workstation domain integration
+- Computer account and security group verification
+- Domain authentication and secure channel validation
 - Group Policy processing and verification
 
-### Networking and Troubleshooting
+### Network Services
 
-- Static IPv4 configuration
-- DNS forward and reverse lookup validation
-- LDAP SRV record verification
+- Virtual network configuration
+- Static IPv4 addressing
+- DNS forward and reverse resolution
+- LDAP SRV record validation
 - DHCP scope configuration
-- DHCP client verification
+- Centralized client IP address assignment
 - Domain time synchronization
-- PowerShell-based diagnostics
 
-## Project Documentation
+### Administration and Diagnostic Tools
 
-### Day 01 – Deployment and Baseline Validation
+- Active Directory Users and Computers
+- Windows Server Manager
+- DNS Manager
+- DHCP Manager
+- Windows PowerShell
+- Windows Command Prompt
+- Group Policy diagnostics
+- Oracle VirtualBox
 
-Established a functional Active Directory environment with centralized identity management, DNS, DHCP, domain authentication, and Group Policy processing.
+## Technical Documentation
 
-[View Day 01 Documentation and Screenshots](day-01-pre-hardening/README.md)
+### Infrastructure Deployment and Baseline Validation
 
-## Career Relevance
+The initial implementation established and validated a functional Windows domain environment supporting centralized authentication, DNS, DHCP, and Group Policy processing.
 
-This project demonstrates technical competencies relevant to the following roles:
+[View Technical Documentation and Implementation Evidence](01-infrastructure-deployment/README.md)
 
-- IT Helpdesk Level 1
-- IT Helpdesk Level 2
-- IT Support Specialist
-- Desktop Support Technician
-- Technical Support Specialist
-- Junior System Administrator
+## Project Scope and Limitations
+
+This infrastructure operates within an isolated virtual lab environment.
+
+The current implementation consists of a single domain controller and one domain-joined workstation. Production-scale redundancy, enterprise monitoring, and advanced security controls are outside the scope of the initial deployment.
+
+Additional configurations will be implemented in subsequent phases.
 
 ## Disclaimer
 
-All configurations and activities were performed in a controlled virtual lab environment for educational and professional development purposes.
+This project is a personal technical lab developed for practical experience in Windows infrastructure administration and IT support. All accounts, configurations, and network services operate within a simulated environment.
