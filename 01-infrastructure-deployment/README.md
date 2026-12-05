@@ -53,9 +53,7 @@ Created two virtual machines to simulate a corporate domain controller and emplo
 
 ![VirtualBox Environment](screenshots/01-virtualbox-environment.webp)
 
-### Helpdesk Relevance
 
-Virtual machine management and Windows operating system configuration.
 
 ---
 
@@ -81,9 +79,6 @@ Disabled VirtualBox DHCP to prevent conflicts with the Windows Server DHCP servi
 
 Both virtual machines were configured to communicate within the same network.
 
-### Helpdesk Relevance
-
-Network adapter configuration and DHCP conflict prevention.
 
 ---
 
@@ -106,9 +101,7 @@ Configured a static IP address for the domain controller.
 
 The server has a consistent IP address for providing Active Directory, DNS, and DHCP services.
 
-### Helpdesk Relevance
 
-TCP/IP configuration and network connectivity diagnostics.
 
 ---
 
@@ -132,9 +125,7 @@ Get-ADDomainController
 
 Successfully verified the domain, forest, and domain controller configuration.
 
-### Helpdesk Relevance
 
-Enterprise identity infrastructure and Active Directory administration.
 
 ---
 
@@ -160,9 +151,7 @@ nslookup -type=SRV _ldap._tcp.dc._msdcs.corp.example.test. 192.168.56.10
 - Reverse DNS resolution: Successful
 - LDAP SRV record resolution: Successful
 
-### Helpdesk Relevance
 
-DNS troubleshooting, domain join diagnostics, and domain controller discovery.
 
 ---
 
@@ -186,9 +175,7 @@ Configured Windows Server DHCP to provide automatic IP address assignment.
 
 Established a centralized DHCP address pool for client workstations.
 
-### Helpdesk Relevance
 
-DHCP administration and automatic IP address assignment troubleshooting.
 
 ---
 
@@ -215,9 +202,7 @@ ipconfig /all
 | DHCP Server | 192.168.56.10 |
 | DNS Server | 192.168.56.10 |
 
-### Helpdesk Relevance
 
-Client network diagnostics and DHCP lease verification.
 
 ---
 
@@ -237,9 +222,7 @@ Created a standard domain user through Active Directory Users and Computers (ADU
 
 ![Active Directory User Creation](screenshots/08-active-directory-user-creation.webp)
 
-### Helpdesk Relevance
 
-Employee account provisioning and Active Directory user management.
 
 ---
 
@@ -269,9 +252,7 @@ echo %LOGONSERVER%
 | hostname | WIN11-01 |
 | LOGONSERVER | DC01 |
 
-### Helpdesk Relevance
 
-Workstation domain integration and domain authentication troubleshooting.
 
 ---
 
@@ -305,9 +286,7 @@ w32tm /query /status
 - Domain Users group membership verified.
 - Time synchronization with DC01 verified.
 
-### Helpdesk Relevance
 
-PowerShell administration, account verification, and time synchronization diagnostics.
 
 ---
 
@@ -326,7 +305,7 @@ Test-ComputerSecureChannel -Verbose
 
 ### Screenshot
 
-![Computer Secure Channel Validation](screenshots/11-computer-secure-channel-validation.webp)
+![Computer Secure Channel Validation](screenshots/11-computer-secure-channel-validation.png)
 
 ### Results
 
@@ -337,9 +316,7 @@ Test-ComputerSecureChannel -Verbose
 | PartOfDomain | True |
 | Secure Channel | True |
 
-### Helpdesk Relevance
 
-Diagnosing workstation domain trust relationship issues.
 
 ---
 
@@ -372,9 +349,9 @@ gpupdate /target:user /force
 gpresult /r /scope user
 ```
 
-![Domain User Group Policy Validation](screenshots/12a-user-group-policy-validation.webp)
+![Domain User Group Policy Validation](screenshots/12a-user-group-policy-validation.png)
 
-![Domain User Group Policy Results](screenshots/12b-user-group-policy-results.webp)
+![Domain User Group Policy Results](screenshots/12b-user-group-policy-results.png)
 
 ### Result
 
@@ -385,9 +362,7 @@ gpresult /r /scope user
 
 No applicable user-specific GPOs were reported during the baseline configuration.
 
-### Helpdesk Relevance
 
-Group Policy diagnostics, policy refresh, and user context verification.
 
 ---
 
