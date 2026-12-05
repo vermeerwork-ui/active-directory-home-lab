@@ -351,7 +351,7 @@ gpresult /r /scope user
 
 ![Domain User Group Policy Validation](screenshots/12a-user-group-policy-validation.png)
 
-![Domain User Group Policy Results](screenshots/12b-user-group-policy-results.png)
+![Domain User Group Policy Results](screenshots/12b-user-group-policy-validation.png)
 
 ### Result
 
