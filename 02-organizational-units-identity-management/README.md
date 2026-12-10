@@ -148,6 +148,14 @@ Global Security Groups provide a centralized way to organize domain users and pr
 
 Successfully created five Global Security Groups under the Security Groups OU.
 
+### Remote Desktop Security Group – Future Implementation
+
+Created `GG-RemoteDesktop-Users` as a Global Security Group under the Security Groups OU.
+
+This group establishes a centralized access-management structure for future remote workstation administration.
+
+User assignments and Remote Desktop access permissions are intentionally deferred to **Day 06 – Remote Administration and Recovery**, where access configuration, Windows Firewall rules, and RDP connectivity will be implemented and validated.
+
 ---
 
 ## 05. Security Group Membership Assignment
