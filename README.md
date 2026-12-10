@@ -54,7 +54,7 @@ flowchart TD
 | Phase | Implementation | Status |
 |---|---|---|
 | 01 | [Active Directory Infrastructure Deployment](01-infrastructure-deployment/README.md) | Completed |
-| 02 | Organizational Units and Identity Management | Planned |
+| 02 | [Organizational Units and Identity Management](02-organizational-units-identity-management/README.md) | Completed |
 | 03 | Group Policy and Security Hardening | Planned |
 | 04 | File Sharing and Access Control | Planned |
 | 05 | Windows Endpoint Administration | Planned |
