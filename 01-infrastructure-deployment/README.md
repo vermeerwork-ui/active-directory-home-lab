@@ -361,6 +361,14 @@ gpresult /r /scope user
 
 No applicable user-specific GPOs were reported during the baseline configuration.
 
+### Implementation Note
+
+Baseline Group Policy processing was checked using `gpupdate` and `gpresult`.
+
+The computer policy report showed the Default Domain Policy. No custom departmental or workstation-specific Group Policy Objects were created during this phase.
+
+Custom Group Policy implementation and application testing are scheduled for Day 05 of the project roadmap.
+
 
 
 ---
