@@ -98,7 +98,7 @@ Select-Object Name, SamAccountName, Enabled
 
 ### Screenshot
 
-![Forest and Employee Account Verification](screenshots/02-forest-and-employee-account-verification.webp)
+![Forest and Employee Account Verification](screenshots/02-forest-and-employee-account-verification.png)
 
 ### Result
 
@@ -139,7 +139,7 @@ Select-Object Name
 
 ### Screenshot
 
-![Help Desk Account and Group Verification](screenshots/03-helpdesk-account-and-group-verification.webp)
+![Help Desk Account and Group Verification](screenshots/03-helpdesk-account-and-group-verification.png)
 
 ### Result
 
@@ -333,7 +333,7 @@ runas /netonly /user:CORP\helpdesk01 "mmc.exe dsa.msc"
 
 ### Screenshot
 
-![John Smith Password Reset Success](screenshots/05-password-reset-success.webp)
+![John Smith Password Reset Success](screenshots/05-password-reset-success.png)
 
 ### Result
 
@@ -361,7 +361,7 @@ John Smith completed the password-change process successfully.
 
 ### Screenshot
 
-![John Smith Password Change](screenshots/06-johnsmith-password-change.webp)
+![John Smith Password Change](screenshots/06-johnsmith-password-change.png)
 
 ### Result
 
@@ -393,7 +393,7 @@ echo %LOGONSERVER%
 
 ### Screenshot
 
-![John Smith Domain Login Validation](screenshots/07-johnsmith-domain-login-validation.webp)
+![John Smith Domain Login Validation](screenshots/07-johnsmith-domain-login-validation.png)
 
 ### Result
 
@@ -475,7 +475,7 @@ Format-List LockoutThreshold,
 
 ### Screenshot
 
-![Domain Account Lockout Policy](screenshots/08-domain-account-lockout-policy.webp)
+![Domain Account Lockout Policy](screenshots/08-domain-account-lockout-policy.png)
 
 ### Result
 
@@ -547,9 +547,9 @@ Format-List Name,Enabled,LockedOut,badPwdCount,lockoutTime
 
 ### Screenshots
 
-![James Wilson Account Lockout](screenshots/09-james-wilson-account-lockout.webp)
+![James Wilson Account Lockout](screenshots/09-james-wilson-account-lockout.png)
 
-![James Wilson Lockout PowerShell Validation](screenshots/10-james-wilson-lockout-powershell-validation.webp)
+![James Wilson Lockout PowerShell Validation](screenshots/10-james-wilson-lockout-powershell-validation.png)
 
 ### Result
 
@@ -600,9 +600,9 @@ Format-List Name,SamAccountName,Enabled,
 
 ### Screenshots
 
-![James Wilson Account Unlock](screenshots/11-james-wilson-account-unlock.webp)
+![James Wilson Account Unlock](screenshots/11-james-wilson-account-unlock.png)
 
-![James Wilson Unlock PowerShell Validation](screenshots/12-james-wilson-unlock-powershell-validation.webp)
+![James Wilson Unlock PowerShell Validation](screenshots/12-james-wilson-unlock-powershell-validation.png)
 
 ### Result
 
@@ -634,7 +634,7 @@ This test demonstrates the use of least-privilege access control.
 
 ### Screenshot
 
-![Domain Admins Membership Restriction](screenshots/13-domain-admins-membership-restriction.webp)
+![Domain Admins Membership Restriction](screenshots/13-domain-admins-membership-restriction.png)
 
 ### Result
 
@@ -683,7 +683,7 @@ Select-Object Name
 
 ### Screenshot
 
-![Help Desk Privileged Group Membership Check](screenshots/14-helpdesk-privileged-group-membership-check.webp)
+![Help Desk Privileged Group Membership Check](screenshots/14-helpdesk-privileged-group-membership-check.png)
 
 ### Result
 
