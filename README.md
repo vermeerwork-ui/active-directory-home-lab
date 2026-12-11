@@ -55,7 +55,7 @@ flowchart TD
 |---|---|---|
 | 01 | [Active Directory Infrastructure Deployment](01-infrastructure-deployment/README.md) | Completed |
 | 02 | [Organizational Units and Identity Management](02-organizational-units-identity-management/README.md) | Completed |
-| 03 | Group Policy and Security Hardening | Planned |
+| 03 | [Group Policy and Security Hardening](03-helpdesk-delegation-account-administration/README.md) | Completed |
 | 04 | File Sharing and Access Control | Planned |
 | 05 | Windows Endpoint Administration | Planned |
 | 06 | Helpdesk Incident Simulation and Resolution | Planned |
@@ -101,6 +101,20 @@ flowchart TD
 The initial implementation established and validated a functional Windows domain environment supporting centralized authentication, DNS, DHCP, and Group Policy processing.
 
 [View Technical Documentation and Implementation Evidence](01-infrastructure-deployment/README.md)
+
+
+### Organizational Units and Identity Management
+
+Expanded the Active Directory environment by creating departmental Organizational Units, provisioning employee accounts, and configuring Global Security Groups. Organized Helpdesk accounts and domain workstations, validated employee domain authentication, and performed Active Directory administration and employee directory reporting using PowerShell.
+
+[View Day 02 Documentation and Implementation Evidence](02-organizational-units-identity-management/README.md)
+
+
+### Help Desk Delegation and Account Administration
+
+Configured delegated Active Directory permissions for Help Desk technicians, including employee password resets, account unlocking, and privileged group membership restrictions.
+
+[View Day 03 Documentation and Implementation Evidence](03-helpdesk-delegation-account-administration/README.md)
 
 ## Project Scope and Limitations
 
