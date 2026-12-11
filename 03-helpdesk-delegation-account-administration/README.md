@@ -245,9 +245,9 @@ The objective was to allow authorized Help Desk technicians to reset employee pa
 6. Completed the delegation wizard.
 7. Repeated the configuration for the IT, HR, and Finance departments.
 
-### Screenshot Evidence
+### Screenshot
 
-The original Delegation Wizard completion screens were not retained. Successful password reset testing and the resulting account changes are documented in the following sections.
+![Organizational Unit Structure](screenshots/custom1.png)
 
 ### Result
 
@@ -292,9 +292,9 @@ The lockoutTime attribute stores information associated with an Active Directory
 
 The delegated read and write permissions allow Help Desk technicians to inspect and clear account lockout status on the user objects within the delegated scope.
 
-### Screenshot Evidence
+### Screenshot
 
-The original custom delegation wizard screenshots were not retained. The successful account unlocking operation and PowerShell verification are provided in the following sections.
+![Organizational Unit Structure](screenshots/custom2.png)
 
 ### Result
 
