@@ -247,7 +247,7 @@ The objective was to allow authorized Help Desk technicians to reset employee pa
 
 ### Screenshot
 
-![Organizational Unit Structure](screenshots/custom%201.png)
+![Organizational Unit Structure](screenshots/delegation.png)
 
 ### Result
 
@@ -294,6 +294,7 @@ The delegated read and write permissions allow Help Desk technicians to inspect 
 
 ### Screenshot
 
+![Organizational Unit Structure](screenshots/custom%201.png)
 ![Organizational Unit Structure](screenshots/custom%202.png)
 
 ### Result
