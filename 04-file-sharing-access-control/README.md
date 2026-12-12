@@ -77,7 +77,7 @@ These groups were used to assign departmental NTFS permissions rather than assig
 
 ### Screenshot Evidence
 
-![Domain Local Security Groups](screenshots/02-domain-local-security-groups.png)
+![Domain Local Security Groups](screenshots/02-active-directory-security-groups.png)
 
 ---
 
@@ -132,7 +132,7 @@ Existing inherited permissions were reviewed during configuration.
 
 ### Screenshot Evidence
 
-![NTFS Permission Configuration](screenshots/04-ntfs-permission-configuration.png)
+![NTFS Permission Configuration](screenshots/04-ntfs-permissions-configuration.png)
 
 ---
 
@@ -150,7 +150,7 @@ These shares allow domain-connected Windows clients to access departmental resou
 
 ### Screenshot Evidence
 
-![SMB Departmental Shares](screenshots/05-smb-departmental-shares.png)
+![SMB Departmental Shares](screenshots/05-server-manager-smb-shares.png)
 
 ---
 
@@ -169,7 +169,7 @@ Although Authenticated Users were granted Change and Read permissions at the sha
 
 ### Screenshot Evidence
 
-![SMB Share Permission Verification](screenshots/06-smb-share-permission-verification.png)
+![SMB Share Permission Verification](screenshots/06-authorized-it-share-access.png)
 
 ---
 
@@ -195,7 +195,7 @@ John Smith successfully accessed the IT departmental share. Attempts to access t
 
 **Screenshot Evidence**
 
-![John Smith Departmental Access Control Testing](screenshots/07-departmental-access-control-testing.png)
+![John Smith Departmental Access Control Testing](screenshots/07-unauthorized-hr-share-access.png)
 
 ### 8.2 Finance Department – Michael Brown
 
@@ -221,7 +221,7 @@ Attempts to access the IT and HR shares returned Windows network permission erro
 
 **IT Share – Access Denied**
 
-![IT Share Access Denied - Michael Brown](screenshots/13-it-share-access-denied-michael-brown.png)
+![IT Share Access Denied - Michael Brown](screenshots/13-smb-connectivity-validation.png)
 
 **HR Share – Access Denied**
 
