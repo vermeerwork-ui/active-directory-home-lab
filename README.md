@@ -122,6 +122,18 @@ Established departmental file-sharing resources using Active Directory security 
 
 [View Day 04 Documentation and Implementation Evidence](04-file-sharing-access-control/README.md)
 
+
+## Key Skills and Technologies
+
+| Category | Skills and Technologies |
+|---|---|
+| Identity and Access Management | Active Directory, Organizational Units (OUs), User Account Provisioning, Global and Domain Local Security Groups, Delegated Administration |
+| Windows Server Administration | Windows Server 2022, Active Directory Domain Services (AD DS), DNS, DHCP, SMB File Sharing |
+| Access Control and Security | AGDLP Group Nesting, NTFS Permissions, SMB Share Permissions, Departmental Access Control |
+| Windows Client Administration | Windows 11 Pro, Domain Joining, Domain Authentication, Network Drive Mapping |
+| Scripting and Troubleshooting | Windows PowerShell, Active Directory Reporting, Network Connectivity Testing, Configuration Validation |
+| Virtualization and Networking | Oracle VirtualBox, Host-only Networking, IPv4 Configuration, Virtual Machine Administration |
+
 ## Project Scope and Limitations
 
 This infrastructure operates within an isolated virtual lab environment.
