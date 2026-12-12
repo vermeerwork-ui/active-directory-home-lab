@@ -329,7 +329,7 @@ This confirmed that the Windows 11 client could establish a TCP connection to th
 
 ## 11. PowerShell Configuration and Validation
 
-PowerShell was used to verify the storage volume, departmental folders, SMB shares, group memberships, NTFS permissions, and network connectivity.
+PowerShell was used throughout the implementation to validate the storage volume, departmental folder structure, SMB shares, NTFS permissions, security group membership, and network connectivity. Dedicated PowerShell evidence is included below for NTFS permissions and AGDLP group membership.
 
 ### Verify Storage Volume
 
