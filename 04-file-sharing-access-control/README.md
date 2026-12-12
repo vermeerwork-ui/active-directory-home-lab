@@ -323,7 +323,7 @@ This confirmed that the Windows 11 client could establish a TCP connection to th
 
 ### Screenshot
 
-![SMB Network Connectivity Validation](screenshots/10-smb-share-permissions-validation.png)
+![SMB Network Connectivity Validation](screenshots/13-smb-connectivity-validation.png)
 
 ---
 
@@ -387,7 +387,7 @@ Test-NetConnection DC01 -Port 445
 
 ### Screenshot
 
-![PowerShell Departmental Share Validation](screenshots/13-smb-connectivity-validation.png)
+![PowerShell Departmental Share Validation](screenshots/10-smb-share-permissions-validation.png)
 
 ---
 
