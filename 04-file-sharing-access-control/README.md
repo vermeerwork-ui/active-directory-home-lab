@@ -6,7 +6,7 @@ The objective of Day 04 was to implement departmental file-sharing resources wit
 
 The implementation used Active Directory security groups, AGDLP group nesting, NTFS permissions, and Server Message Block (SMB) network shares.
 
-The configuration allows authorized employees to access their respective departmental folders while preventing access to folders belonging to other departments.
+The configuration allows authorized employees to access their respective departmental folders while restricting access to folders belonging to other departments.
 
 ### Lab Environment
 
@@ -53,8 +53,13 @@ PowerShell `Test-Path` commands returned `True` for all three departmental folde
 
 ### Screenshot Evidence
 
-1. `01-departmental-folder-structure.png`
-2. `11-final-storage-and-share-path-validation.png`
+**Departmental Folder Structure**
+
+![Departmental Folder Structure](screenshots/01-departmental-folder-structure.png)
+
+**Final Storage and Share Path Validation**
+
+![Final Storage and Share Path Validation](screenshots/11-final-storage-and-share-path-validation.png)
 
 ---
 
@@ -72,7 +77,7 @@ These groups were used to assign departmental NTFS permissions rather than assig
 
 ### Screenshot Evidence
 
-3. `02-domain-local-security-groups.png`
+![Domain Local Security Groups](screenshots/02-domain-local-security-groups.png)
 
 ---
 
@@ -99,7 +104,7 @@ This structure separates employee membership from resource permissions and makes
 
 ### Screenshot Evidence
 
-4. `03-departmental-group-memberships-gui.png`
+![Departmental Group Memberships](screenshots/03-departmental-group-memberships-gui.png)
 
 ---
 
@@ -127,7 +132,7 @@ Existing inherited permissions were reviewed during configuration.
 
 ### Screenshot Evidence
 
-5. `04-ntfs-permission-configuration.png`
+![NTFS Permission Configuration](screenshots/04-ntfs-permission-configuration.png)
 
 ---
 
@@ -145,7 +150,7 @@ These shares allow domain-connected Windows clients to access departmental resou
 
 ### Screenshot Evidence
 
-6. `05-smb-departmental-shares.png`
+![SMB Departmental Shares](screenshots/05-smb-departmental-shares.png)
 
 ---
 
@@ -164,7 +169,7 @@ Although Authenticated Users were granted Change and Read permissions at the sha
 
 ### Screenshot Evidence
 
-7. `06-smb-share-permission-verification.png`
+![SMB Share Permission Verification](screenshots/06-smb-share-permission-verification.png)
 
 ---
 
@@ -188,6 +193,10 @@ The tests confirmed that employees could access their assigned departmental shar
 
 John Smith successfully accessed the IT departmental share. Attempts to access the HR and Finance shares returned permission-denied messages.
 
+**Screenshot Evidence**
+
+![John Smith Departmental Access Control Testing](screenshots/07-departmental-access-control-testing.png)
+
 ### 8.2 Finance Department – Michael Brown
 
 **Account:** `finance.user01`
@@ -203,6 +212,20 @@ John Smith successfully accessed the IT departmental share. Attempts to access t
 Michael Brown successfully accessed the Finance departmental share and viewed the `Finance-Access-Test.txt` file.
 
 Attempts to access the IT and HR shares returned Windows network permission errors.
+
+**Screenshot Evidence**
+
+**Finance Share – Access Allowed**
+
+![Finance Share Access Allowed - Michael Brown](screenshots/12-finance-share-access-allowed-michael-brown.png)
+
+**IT Share – Access Denied**
+
+![IT Share Access Denied - Michael Brown](screenshots/13-it-share-access-denied-michael-brown.png)
+
+**HR Share – Access Denied**
+
+![HR Share Access Denied - Michael Brown](screenshots/14-hr-share-access-denied-michael-brown.png)
 
 ### 8.3 HR Department – Sarah Miller
 
@@ -220,6 +243,20 @@ Sarah Miller successfully accessed the HR departmental share and viewed the `HR-
 
 Attempts to access the IT and Finance shares returned Windows network permission errors.
 
+**Screenshot Evidence**
+
+**HR Share – Access Allowed**
+
+![HR Share Access Allowed - Sarah Miller](screenshots/15-hr-share-access-allowed-sarah-miller.png)
+
+**IT Share – Access Denied**
+
+![IT Share Access Denied - Sarah Miller](screenshots/16-it-share-access-denied-sarah-miller.png)
+
+**Finance Share – Access Denied**
+
+![Finance Share Access Denied - Sarah Miller](screenshots/17-finance-share-access-denied-sarah-miller.png)
+
 ### Access Control Test Summary
 
 | Employee | Department | Authorized Share | Unauthorized Shares |
@@ -230,194 +267,8 @@ Attempts to access the IT and Finance shares returned Windows network permission
 
 **Validation Result:** All three departmental accounts demonstrated the expected access behavior in the documented tests.
 
-### Screenshot Evidence
-
-8. `07-departmental-access-control-testing.png`
-
-**Michael Brown – Finance Department**
-
-9. `12-finance-share-access-allowed-michael-brown.png`
-
-10. `13-it-share-access-denied-michael-brown.png`
-
-11. `14-hr-share-access-denied-michael-brown.png`
-
-**Sarah Miller – HR Department**
-
-12. `15-hr-share-access-allowed-sarah-miller.png`
-
-13. `16-it-share-access-denied-sarah-miller.png`
-
-14. `17-finance-share-access-denied-sarah-miller.png`
-
 ---
 
 ## 9. Network Drive Mapping
 
-The IT departmental share was mapped as a network drive on the Windows 11 client.
-
-| Drive Letter | Network Share | Configuration |
-|---|---|---|
-| `L:` | `\\DC01\IT-Share` | Persistent Mapping |
-
-The drive was configured using the following command:
-
-```cmd
-net use L: \\DC01\IT-Share /persistent:yes
-```
-
-The persistent mapping allows the network drive to remain configured across user sessions.
-
-No additional HR or Finance network drive mappings were configured as part of this implementation.
-
-### Screenshot Evidence
-
-15. `08-it-network-drive-mapping.png`
-
----
-
-## 10. SMB Network Connectivity Validation
-
-Network connectivity to the SMB service on the domain controller was tested from the Windows 11 client.
-
-The following PowerShell command was executed:
-
-```powershell
-Test-NetConnection DC01 -Port 445
-```
-
-**Validation Result:**
-
-```text
-TcpTestSucceeded : True
-```
-
-This confirmed that the Windows 11 client could establish a TCP connection to the SMB service on DC01 through port 445.
-
-### Screenshot Evidence
-
-16. `09-smb-network-connectivity-validation.png`
-
----
-
-## 11. PowerShell Configuration and Validation
-
-PowerShell was used to verify the storage volume, departmental folders, SMB shares, group memberships, NTFS permissions, and network connectivity.
-
-### Verify Storage Volume
-
-```powershell
-Get-Volume -DriveLetter D
-```
-
-### Verify Departmental Folder Existence
-
-```powershell
-Test-Path "D:\Shares\IT"
-Test-Path "D:\Shares\HR"
-Test-Path "D:\Shares\Finance"
-```
-
-### Verify SMB Shares
-
-```powershell
-Get-SmbShare | Select-Object Name,Path,Description
-```
-
-### Verify SMB Share Permissions
-
-```powershell
-Get-SmbShareAccess -Name "IT-Share"
-Get-SmbShareAccess -Name "HR-Share"
-Get-SmbShareAccess -Name "Finance-Share"
-```
-
-### Verify NTFS Permissions
-
-```powershell
-Get-Acl "D:\Shares\IT" | Format-List Owner,AccessToString
-
-Get-Acl "D:\Shares\HR" | Format-List Owner,AccessToString
-
-Get-Acl "D:\Shares\Finance" | Format-List Owner,AccessToString
-```
-
-### Verify Domain Local Group Memberships
-
-```powershell
-Get-ADGroupMember -Identity "DL-IT-Share-RW"
-
-Get-ADGroupMember -Identity "DL-HR-Share-RW"
-
-Get-ADGroupMember -Identity "DL-Finance-Share-RW"
-```
-
-### Verify SMB Network Connectivity
-
-```powershell
-Test-NetConnection DC01 -Port 445
-```
-
-### Screenshot Evidence
-
-17. `10-powershell-departmental-share-validation.png`
-
----
-
-## 12. Implementation Results
-
-The Day 04 implementation established departmental file-sharing resources with access restrictions based on Active Directory security group membership.
-
-The following tasks were completed:
-
-- Configured the `D:` NTFS storage volume for departmental shared folders.
-- Created IT, HR, and Finance departmental directories.
-- Created three Domain Local Security Groups for departmental resource access.
-- Implemented AGDLP group nesting using the existing Global Security Groups.
-- Configured NTFS permissions for departmental folders.
-- Created three SMB network shares on DC01.
-- Configured SMB share-level permissions.
-- Tested departmental access using John Smith, Michael Brown, and Sarah Miller.
-- Confirmed authorized access and unauthorized access denial for all three tested accounts.
-- Configured persistent network drive mapping for the IT share.
-- Verified SMB connectivity using PowerShell.
-
-## 13. Skills Demonstrated
-
-This implementation provided practical experience in:
-
-- Windows Server file and folder administration
-- NTFS permission management
-- SMB file-sharing configuration
-- Active Directory security group administration
-- AGDLP access management
-- Department-based access control
-- Windows 11 network share access
-- Network drive mapping
-- PowerShell validation and troubleshooting
-- Basic enterprise file server administration
-
-These tasks reflect common IT support and infrastructure responsibilities involving employee access, shared resources, and departmental permissions.
-
----
-
-## 14. Day 04 Completion Status
-
-**Status: Completed**
-
-The departmental file-sharing environment was configured and validated using three employee accounts from IT, HR, and Finance.
-
-The successful and denied access tests demonstrated that departmental resource access was being controlled through the configured Active Directory group structure and NTFS permissions.
-
-**Next Implementation Phase:**
-
-Day 05 – Group Policy and Endpoint Configuration
-
-Planned activities include custom user and computer Group Policy Objects, OU policy linking, security filtering, drive mapping, and Group Policy application validation.
-
----
-
-## Project Repository
-
-[Active Directory Home Lab – GitHub Repository](https://github.com/vermeerwork-ui/active-directory-home-lab)
-
+The IT departmental share was mapped as a network drive
