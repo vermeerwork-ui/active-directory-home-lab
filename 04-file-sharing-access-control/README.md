@@ -169,7 +169,7 @@ Although Authenticated Users were granted Change and Read permissions at the sha
 
 ### Screenshot
 
-![SMB Share Permission Verification](screenshots/06-authorized-it-share-access.png)
+![SMB Share Permission Verification](screenshots/10-smb-share-permissions-validation.png)
 
 ---
 
