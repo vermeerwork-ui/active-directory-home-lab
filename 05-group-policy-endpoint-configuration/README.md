@@ -84,7 +84,7 @@ Select-Object Name, DistinguishedName
 
 ### Screenshot Evidence
 
-![Initial GPO and workstation inventory](screenshots/01-initial-gpo-and-workstation-inventory.png)
+![Initial GPO and workstation inventory](screenshots/01-gpo-baseline-and-workstation-ou-inventory.png)
 
 ![Active Directory OU structure](screenshots/02-active-directory-ou-structure.png)
 
@@ -122,7 +122,7 @@ The initial setting implemented was Windows Defender Firewall configuration for 
 
 ### Screenshot Evidence
 
-![Workstation baseline GPO linked to Workstations OU](screenshots/03-workstation-baseline-gpo-link.png)
+![Workstation baseline GPO linked to Workstations OU](screenshots/03-workstation-gpo-link.png)
 
 ---
 
@@ -152,7 +152,7 @@ The Private and Public firewall profiles were left unchanged.
 
 ### Screenshot Evidence
 
-![Windows Defender Firewall Domain Profile configuration](screenshots/04-windows-defender-firewall-domain-profile.png)
+![Windows Defender Firewall Domain Profile configuration](screenshots/04-workstation-firewall-domain-profile.png)
 
 ---
 
@@ -194,7 +194,7 @@ Private and Public profiles remained disabled in the captured validation.
 
 ### Screenshot Evidence
 
-![Workstation GPO application and firewall validation](screenshots/05-workstation-gpo-application-validation.png)
+![Workstation GPO application and firewall validation](screenshots/05-workstation-gpo-and-firewall-validation.png)
 
 ### Result
 
@@ -250,9 +250,9 @@ The same drive letter, L:, was used for all three departments. Each user receive
 
 ### Screenshot Evidence
 
-![IT drive mapping preference configuration](screenshots/06-it-drive-mapping-preference.png)
+![IT drive mapping preference configuration](screenshots/06-it-drive-map-preference.png)
 
-![Departmental drive mapping entries](screenshots/08-departmental-drive-mapping-entries.png)
+![Departmental drive mapping entries](screenshots/08-departmental-drive-map-items.png)
 
 ---
 
@@ -396,7 +396,7 @@ The IT share was successfully mapped to L: and was accessible from John Smith's 
 
 ### Screenshot Evidence
 
-![IT user drive mapping validation](screenshots/09-it-drive-mapping-validation.png)
+![IT user drive mapping validation](screenshots/09-it-user-drive-mapping-validation.png)
 
 ### 10.2 HR Department – Sarah Miller
 
@@ -434,7 +434,7 @@ The HR share was successfully mapped to L: and was accessible from Sarah Miller'
 
 ### Screenshot Evidence
 
-![HR user drive mapping validation](screenshots/10-hr-drive-mapping-validation.png)
+![HR user drive mapping validation](screenshots/10-hr-user-drive-mapping-validation.png)
 
 ### 10.3 Finance Department – Michael Brown
 
@@ -472,7 +472,7 @@ The Finance share was successfully mapped to L: and was accessible from Michael 
 
 ### Screenshot Evidence
 
-![Finance user drive mapping validation](screenshots/11-finance-drive-mapping-validation.png)
+![Finance user drive mapping validation](screenshots/11-finance-user-drive-mapping-validation.png)
 
 ---
 
@@ -506,15 +506,15 @@ The Group Policy Results confirmed:
 
 **IT Department – John Smith**
 
-![IT user Group Policy Results](screenshots/12-it-user-gpo-results.png)
+![IT user Group Policy Results](screenshots/12-it-user-gpo-result.png)
 
 **HR Department – Sarah Miller**
 
-![HR user Group Policy Results](screenshots/13-hr-user-gpo-results.png)
+![HR user Group Policy Results](screenshots/13-hr-user-gpo-result.png)
 
 **Finance Department – Michael Brown**
 
-![Finance user Group Policy Results](screenshots/14-finance-user-gpo-results.png)
+![Finance user Group Policy Results](screenshots/14-finance-user-gpo-result.png)
 
 ### Result
 
