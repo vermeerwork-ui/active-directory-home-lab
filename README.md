@@ -55,8 +55,8 @@ flowchart TD
 |---|---|---|
 | 01 | [Active Directory Infrastructure Deployment](01-infrastructure-deployment/README.md) | Completed |
 | 02 | [Organizational Units and Identity Management](02-organizational-units-identity-management/README.md) | Completed |
-| 03 | [Group Policy and Security Hardening](03-helpdesk-delegation-account-administration/README.md) | Completed |
-| 04 | File Sharing and Access Control | Planned |
+| 03 | [Help Desk Delegation and Account Administration](03-helpdesk-delegation-account-administration/README.md) | Completed |
+| 04 | [File Sharing and Access Control](04-file-sharing-access-control/README.md) | Completed |
 | 05 | Windows Endpoint Administration | Planned |
 | 06 | Helpdesk Incident Simulation and Resolution | Planned |
 | 07 | Infrastructure Auditing and Final Validation | Planned |
@@ -115,6 +115,12 @@ Expanded the Active Directory environment by creating departmental Organizationa
 Configured delegated Active Directory permissions for Help Desk technicians, including employee password resets, account unlocking, and privileged group membership restrictions.
 
 [View Day 03 Documentation and Implementation Evidence](03-helpdesk-delegation-account-administration/README.md)
+
+### File Sharing and Access Control
+
+Established departmental file-sharing resources using Active Directory security groups, AGDLP group nesting, NTFS permissions, and SMB network shares. Validated departmental access restrictions, network drive mapping, and SMB connectivity through Windows 11 and PowerShell.
+
+[View Day 04 Documentation and Implementation Evidence](04-file-sharing-access-control/README.md)
 
 ## Project Scope and Limitations
 
