@@ -51,7 +51,7 @@ D:\
 
 PowerShell `Test-Path` commands returned `True` for all three departmental folders, confirming that the directories existed.
 
-### Screenshot Evidence
+### Screenshot
 
 **Departmental Folder Structure**
 
@@ -75,7 +75,7 @@ Three Domain Local Security Groups were created to manage access to departmental
 
 These groups were used to assign departmental NTFS permissions rather than assigning permissions individually to every employee.
 
-### Screenshot Evidence
+### Screenshot
 
 ![Domain Local Security Groups](screenshots/02-active-directory-security-groups.png)
 
@@ -102,7 +102,7 @@ Departmental Global Security Groups were nested into their corresponding Domain 
 
 This structure separates employee membership from resource permissions and makes departmental access administration easier to maintain.
 
-### Screenshot Evidence
+### Screenshot
 
 ![Departmental Group Memberships](screenshots/03-departmental-group-memberships-gui.png)
 
@@ -130,9 +130,9 @@ Examples:
 
 Existing inherited permissions were reviewed during configuration.
 
-### Screenshot Evidence
+### Screenshot
 
-![NTFS Permission Configuration](screenshots/04-ntfs-permission-configuration.png)
+![NTFS Permission Configuration](screenshots/04-ntfs-permissions-configuration.png)
 
 ---
 
@@ -148,7 +148,7 @@ The departmental folders were published as SMB network shares on the domain cont
 
 These shares allow domain-connected Windows clients to access departmental resources over the network.
 
-### Screenshot Evidence
+### Screenshot
 
 ![SMB Departmental Shares](screenshots/05-server-manager-smb-shares.png)
 
@@ -167,7 +167,7 @@ The effective network access is determined by the combination of SMB share permi
 
 Although Authenticated Users were granted Change and Read permissions at the share level, access to departmental folder contents remained controlled by the NTFS permissions assigned to the corresponding Domain Local Security Groups.
 
-### Screenshot Evidence
+### Screenshot
 
 ![SMB Share Permission Verification](screenshots/06-authorized-it-share-access.png)
 
@@ -193,7 +193,7 @@ The tests confirmed that employees could access their assigned departmental shar
 
 John Smith successfully accessed the IT departmental share. Attempts to access the HR and Finance shares returned permission-denied messages.
 
-**Screenshot Evidence**
+**Screenshot**
 
 ![John Smith Departmental Access Control Testing](screenshots/07-unauthorized-hr-share-access.png)
 
@@ -213,7 +213,7 @@ Michael Brown successfully accessed the Finance departmental share and viewed th
 
 Attempts to access the IT and HR shares returned Windows network permission errors.
 
-**Screenshot Evidence**
+**Screenshot**
 
 **Finance Share – Access Allowed**
 
@@ -243,7 +243,7 @@ Sarah Miller successfully accessed the HR departmental share and viewed the `HR-
 
 Attempts to access the IT and Finance shares returned Windows network permission errors.
 
-**Screenshot Evidence**
+**Screenshot**
 
 **HR Share – Access Allowed**
 
@@ -287,7 +287,7 @@ The persistent mapping allows the network drive to remain configured across user
 
 No additional HR or Finance network drive mappings were configured as part of this implementation.
 
-### Screenshot Evidence
+### Screenshot
 
 ![IT Network Drive Mapping](screenshots/08-unauthorized-finance-share-access.png)
 
@@ -311,7 +311,7 @@ TcpTestSucceeded : True
 
 This confirmed that the Windows 11 client could establish a TCP connection to the SMB service on DC01 through port 445.
 
-### Screenshot Evidence
+### Screenshot
 
 ![SMB Network Connectivity Validation](screenshots/09-smb-network-connectivity-validation.png)
 
@@ -375,7 +375,7 @@ Get-ADGroupMember -Identity "DL-Finance-Share-RW"
 Test-NetConnection DC01 -Port 445
 ```
 
-### Screenshot Evidence
+### Screenshot
 
 ![PowerShell Departmental Share Validation](screenshots/10-smb-share-permissions-validation.png)
 
