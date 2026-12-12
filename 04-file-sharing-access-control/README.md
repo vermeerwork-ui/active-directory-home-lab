@@ -77,7 +77,7 @@ These groups were used to assign departmental NTFS permissions rather than assig
 
 ### Screenshot Evidence
 
-![Domain Local Security Groups](screenshots/02-domain-local-security-groups.png)
+![Domain Local Security Groups](screenshots/02-active-directory-security-groups.png)
 
 ---
 
@@ -150,7 +150,7 @@ These shares allow domain-connected Windows clients to access departmental resou
 
 ### Screenshot Evidence
 
-![SMB Departmental Shares](screenshots/05-smb-departmental-shares.png)
+![SMB Departmental Shares](screenshots/05-server-manager-smb-shares.png)
 
 ---
 
@@ -169,7 +169,7 @@ Although Authenticated Users were granted Change and Read permissions at the sha
 
 ### Screenshot Evidence
 
-![SMB Share Permission Verification](screenshots/06-smb-share-permission-verification.png)
+![SMB Share Permission Verification](screenshots/06-authorized-it-share-access.png)
 
 ---
 
@@ -195,7 +195,7 @@ John Smith successfully accessed the IT departmental share. Attempts to access t
 
 **Screenshot Evidence**
 
-![John Smith Departmental Access Control Testing](screenshots/07-departmental-access-control-testing.png)
+![John Smith Departmental Access Control Testing](screenshots/07-unauthorized-hr-share-access.png)
 
 ### 8.2 Finance Department – Michael Brown
 
@@ -289,7 +289,7 @@ No additional HR or Finance network drive mappings were configured as part of th
 
 ### Screenshot Evidence
 
-![IT Network Drive Mapping](screenshots/08-it-network-drive-mapping.png)
+![IT Network Drive Mapping](screenshots/08-unauthorized-finance-share-access.png)
 
 ---
 
@@ -377,7 +377,7 @@ Test-NetConnection DC01 -Port 445
 
 ### Screenshot Evidence
 
-![PowerShell Departmental Share Validation](screenshots/10-powershell-departmental-share-validation.png)
+![PowerShell Departmental Share Validation](screenshots/10-smb-share-permissions-validation.png)
 
 ---
 
