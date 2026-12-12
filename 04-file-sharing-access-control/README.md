@@ -197,7 +197,7 @@ John Smith successfully accessed the IT departmental share. Attempts to access t
 
 **IT Share - Access Allowed**
 
-![John Smith Departmental Access Control Testing](screenshots/07-unauthorized-hr-share-access.png)
+![John Smith Departmental Access Control Testing](screenshots/07a-unauthorized-hr-share-access.png)
 
 **HR Share – Access Denied**
 
@@ -205,7 +205,7 @@ John Smith successfully accessed the IT departmental share. Attempts to access t
 
 **Finance Share – Access Denied**
 
-![John Smith Departmental Access Control Testing](screenshots/07-unauthorized-hr-share-access.png)
+![John Smith Departmental Access Control Testing](screenshots/07b-unauthorized-hr-share-access.png)
 
 ### 8.2 Finance Department – Michael Brown
 
