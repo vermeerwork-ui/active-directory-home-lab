@@ -82,7 +82,7 @@ Get-ADComputer "WIN11-01" |
 Select-Object Name, DistinguishedName
 ```
 
-### Screenshot Evidence
+### Screenshot
 
 ![Initial GPO and workstation inventory](screenshots/01-gpo-baseline-and-workstation-ou-inventory.png)
 
@@ -120,7 +120,7 @@ The workstation baseline GPO was created to provide centralized endpoint securit
 
 The initial setting implemented was Windows Defender Firewall configuration for the Domain Profile.
 
-### Screenshot Evidence
+### Screenshot
 
 ![Workstation baseline GPO linked to Workstations OU](screenshots/03-workstation-gpo-link.png)
 
@@ -150,7 +150,7 @@ The Domain Profile was enabled to provide a basic firewall baseline when the wor
 
 The Private and Public firewall profiles were left unchanged.
 
-### Screenshot Evidence
+### Screenshot
 
 ![Windows Defender Firewall Domain Profile configuration](screenshots/04-workstation-firewall-domain-profile.png)
 
@@ -192,7 +192,7 @@ The results confirmed that the Domain Profile was enabled and matched the config
 
 Private and Public profiles remained disabled in the captured validation.
 
-### Screenshot Evidence
+### Screenshot
 
 ![Workstation GPO application and firewall validation](screenshots/05-workstation-gpo-and-firewall-validation.png)
 
@@ -248,7 +248,7 @@ The Update action was selected, and Reconnect was enabled for each drive mapping
 
 The same drive letter, L:, was used for all three departments. Each user received the network share associated with their departmental security group.
 
-### Screenshot Evidence
+### Screenshot
 
 ![IT drive mapping preference configuration](screenshots/06-it-drive-map-preference.png)
 
@@ -342,8 +342,7 @@ The Primary group option was unchecked, and User in group was selected.
 
 The Finance mapping was subsequently refreshed and retested using the `finance.user01` account.
 
-### Screenshot Evidence
-
+### Screenshot
 ![IT security group item-level targeting](screenshots/07-it-security-group-item-targeting.png)
 
 The HR and Finance targeting configurations were also reviewed and corrected or confirmed using their respective departmental Global Security Groups.
@@ -394,7 +393,7 @@ Test-Path "\\DC01\IT-Share"
 
 The IT share was successfully mapped to L: and was accessible from John Smith's session.
 
-### Screenshot Evidence
+### Screenshot
 
 ![IT user drive mapping validation](screenshots/09-it-user-drive-mapping-validation.png)
 
@@ -432,7 +431,7 @@ Test-Path "\\DC01\HR-Share"
 
 The HR share was successfully mapped to L: and was accessible from Sarah Miller's session.
 
-### Screenshot Evidence
+### Screenshot
 
 ![HR user drive mapping validation](screenshots/10-hr-user-drive-mapping-validation.png)
 
@@ -470,7 +469,7 @@ Test-Path "\\DC01\Finance-Share"
 
 The Finance share was successfully mapped to L: and was accessible from Michael Brown's session.
 
-### Screenshot Evidence
+### Screenshot
 
 ![Finance user drive mapping validation](screenshots/11-finance-user-drive-mapping-validation.png)
 
@@ -502,7 +501,7 @@ The Group Policy Results confirmed:
 - GPO-Department-Drive-Mapping appeared under Applied Group Policy Objects.
 - The corresponding departmental Global Security Group appeared in the user's security group membership list.
 
-### Screenshot Evidence
+### Screenshot
 
 **IT Department – John Smith**
 
