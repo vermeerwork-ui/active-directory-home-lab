@@ -57,7 +57,7 @@ flowchart TD
 | 02 | [Organizational Units and Identity Management](02-organizational-units-identity-management/README.md) | Completed |
 | 03 | [Help Desk Delegation and Account Administration](03-helpdesk-delegation-account-administration/README.md) | Completed |
 | 04 | [File Sharing and Access Control](04-file-sharing-access-control/README.md) | Completed |
-| 05 | Group Policy and Endpoint Configuration | Planned |
+| 05 | [Group Policy and Endpoint Configuration](05-group-policy-endpoint-configuration/README.md) | Completed |
 | 06 | Helpdesk Incident Simulation and Recovery | Planned |
 | 07 | Final Validation and Documentation | Planned |
 
@@ -121,6 +121,12 @@ Configured delegated Active Directory permissions for Help Desk technicians, inc
 Established departmental file-sharing resources using Active Directory security groups, AGDLP group nesting, NTFS permissions, and SMB network shares. Validated departmental access restrictions, network drive mapping, and SMB connectivity through Windows 11 and PowerShell.
 
 [View Day 04 Documentation and Implementation Evidence](04-file-sharing-access-control/README.md)
+
+### Group Policy and Endpoint Configuration
+
+Implemented centralized workstation firewall configuration and automated departmental network drive mapping through Group Policy. Used Group Policy Preferences with security-group item-level targeting and validated policy application across IT, HR, and Finance users.
+
+[View Day 05 Documentation and Implementation Evidence](05-group-policy-endpoint-configuration/README.md)
 
 
 ## Key Skills and Technologies
