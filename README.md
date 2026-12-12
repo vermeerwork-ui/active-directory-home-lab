@@ -57,9 +57,9 @@ flowchart TD
 | 02 | [Organizational Units and Identity Management](02-organizational-units-identity-management/README.md) | Completed |
 | 03 | [Help Desk Delegation and Account Administration](03-helpdesk-delegation-account-administration/README.md) | Completed |
 | 04 | [File Sharing and Access Control](04-file-sharing-access-control/README.md) | Completed |
-| 05 | Windows Endpoint Administration | Planned |
-| 06 | Helpdesk Incident Simulation and Resolution | Planned |
-| 07 | Infrastructure Auditing and Final Validation | Planned |
+| 05 | Group Policy and Endpoint Configuration | Planned |
+| 06 | Helpdesk Incident Simulation and Recovery | Planned |
+| 07 | Final Validation and Documentation | Planned |
 
 ## Technical Implementation
 
@@ -71,7 +71,7 @@ flowchart TD
 - Windows workstation domain integration
 - Computer account and security group verification
 - Domain authentication and secure channel validation
-- Group Policy processing and verification
+- Default Domain Policy baseline validation and Group Policy processing verification.
 
 ### Network Services
 
