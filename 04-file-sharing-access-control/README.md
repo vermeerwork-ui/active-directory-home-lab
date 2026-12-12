@@ -387,7 +387,6 @@ Test-NetConnection DC01 -Port 445
 
 ### Screenshot
 
-![PowerShell Departmental Share Validation](screenshots/11-final-storage-and-share-path-validation.png)
 ![PowerShell Departmental Share Validation](screenshots/11-ntfs-permissions-powershell-validation.png)
 ![PowerShell Departmental Share Validation](screenshots/12-agdlp-membership-powershell-validation.png)
 
