@@ -275,7 +275,7 @@ Test-Path L:\
 
 **User Group Policy Results**
 
-![User Group Policy Validation](screenshots/04-Departmental-share-access-validation.png)
+![User Group Policy Validation](screenshots/04-departmental-share-access-validation.png)
 
 **Departmental Drive Mapping Validation**
 
