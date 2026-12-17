@@ -1,4 +1,3 @@
-
 # Active Directory Enterprise Home Lab
 
 ![Windows Server](https://img.shields.io/badge/Windows_Server-2022-0078D4)
@@ -13,7 +12,7 @@ I developed a virtualized Windows domain environment using Windows Server 2022, 
 
 The project focuses on centralized identity management, network services, workstation administration, security configuration, and technical troubleshooting.
 
-The initial implementation establishes a functional Active Directory infrastructure, with subsequent phases focusing on security hardening, access management, and endpoint support.
+The initial implementation establishes a functional Active Directory infrastructure, with subsequent phases focusing on security hardening, access management, endpoint support, and recovery procedures.
 
 ## Infrastructure Environment
 
@@ -58,7 +57,7 @@ flowchart TD
 | 03 | [Help Desk Delegation and Account Administration](03-helpdesk-delegation-account-administration/README.md) | Completed |
 | 04 | [File Sharing and Access Control](04-file-sharing-access-control/README.md) | Completed |
 | 05 | [Group Policy and Endpoint Configuration](05-group-policy-endpoint-configuration/README.md) | Completed |
-| 06 | Helpdesk Incident Simulation and Recovery | Planned |
+| 06 | [Helpdesk Incident Simulation and Recovery](06-helpdesk-incident-simulation-recovery/README.md) | Completed |
 | 07 | Final Validation and Documentation | Planned |
 
 ## Technical Implementation
@@ -71,7 +70,7 @@ flowchart TD
 - Windows workstation domain integration
 - Computer account and security group verification
 - Domain authentication and secure channel validation
-- Default Domain Policy baseline validation and Group Policy processing verification.
+- Default Domain Policy baseline validation and Group Policy processing verification
 
 ### Network Services
 
@@ -81,7 +80,27 @@ flowchart TD
 - LDAP SRV record validation
 - DHCP scope configuration
 - Centralized client IP address assignment
+- DHCP lease renewal and verification
 - Domain time synchronization
+
+### Group Policy and Endpoint Configuration
+
+- Workstation firewall configuration through Group Policy
+- Centralized departmental network drive mapping
+- Group Policy Preferences configuration
+- Security-group item-level targeting
+- User and computer Group Policy application validation
+
+### Administration, Troubleshooting, and Recovery
+
+- Windows PowerShell network diagnostics
+- Controlled DNS failure testing and resolution validation
+- Remote administration using Computer Management
+- WinRM connectivity validation
+- Windows Server Backup feature installation and configuration
+- Backup storage volume validation
+- Backup version verification
+- File restoration and recovery integrity validation
 
 ### Administration and Diagnostic Tools
 
@@ -89,9 +108,11 @@ flowchart TD
 - Windows Server Manager
 - DNS Manager
 - DHCP Manager
+- Group Policy Management
+- Computer Management
+- Windows Server Backup
 - Windows PowerShell
 - Windows Command Prompt
-- Group Policy diagnostics
 - Oracle VirtualBox
 
 ## Technical Documentation
@@ -102,13 +123,11 @@ The initial implementation established and validated a functional Windows domain
 
 [View Technical Documentation and Implementation Evidence](01-infrastructure-deployment/README.md)
 
-
 ### Organizational Units and Identity Management
 
 Expanded the Active Directory environment by creating departmental Organizational Units, provisioning employee accounts, and configuring Global Security Groups. Organized Helpdesk accounts and domain workstations, validated employee domain authentication, and performed Active Directory administration and employee directory reporting using PowerShell.
 
 [View Day 02 Documentation and Implementation Evidence](02-organizational-units-identity-management/README.md)
-
 
 ### Help Desk Delegation and Account Administration
 
@@ -128,6 +147,11 @@ Implemented centralized workstation firewall configuration and automated departm
 
 [View Day 05 Documentation and Implementation Evidence](05-group-policy-endpoint-configuration/README.md)
 
+### Helpdesk Incident Simulation and Recovery
+
+Performed Windows workstation and domain service troubleshooting, including DNS forward and reverse lookup validation, controlled DNS failure testing, DHCP lease renewal, and DHCP scope and lease verification. Validated Group Policy application and departmental drive mapping, tested remote administration and WinRM connectivity, and configured Windows Server Backup. Completed backup verification and file restoration testing to demonstrate recovery procedures.
+
+[View Day 06 Documentation and Implementation Evidence](06-helpdesk-incident-simulation-recovery/README.md)
 
 ## Key Skills and Technologies
 
@@ -135,9 +159,11 @@ Implemented centralized workstation firewall configuration and automated departm
 |---|---|
 | Identity and Access Management | Active Directory, Organizational Units (OUs), User Account Provisioning, Global and Domain Local Security Groups, Delegated Administration |
 | Windows Server Administration | Windows Server 2022, Active Directory Domain Services (AD DS), DNS, DHCP, SMB File Sharing |
-| Access Control and Security | AGDLP Group Nesting, NTFS Permissions, SMB Share Permissions, Departmental Access Control |
+| Access Control and Security | AGDLP Group Nesting, NTFS Permissions, SMB Share Permissions, Departmental Access Control, Group Policy |
 | Windows Client Administration | Windows 11 Pro, Domain Joining, Domain Authentication, Network Drive Mapping |
-| Scripting and Troubleshooting | Windows PowerShell, Active Directory Reporting, Network Connectivity Testing, Configuration Validation |
+| Scripting and Troubleshooting | Windows PowerShell, DNS Diagnostics, DHCP Lease Verification, WinRM, Network Connectivity Testing |
+| Backup and Recovery | Windows Server Backup, Backup Version Verification, File Restoration, Recovery Validation |
+| Remote Administration | Computer Management, Remote Services Administration, Windows Remote Management (WinRM) |
 | Virtualization and Networking | Oracle VirtualBox, Host-only Networking, IPv4 Configuration, Virtual Machine Administration |
 
 ## Project Scope and Limitations
@@ -146,7 +172,9 @@ This infrastructure operates within an isolated virtual lab environment.
 
 The current implementation consists of a single domain controller and one domain-joined workstation. Production-scale redundancy, enterprise monitoring, and advanced security controls are outside the scope of the initial deployment.
 
-Additional configurations will be implemented in subsequent phases.
+The backup destination is a separate virtual disk within the lab environment. It demonstrates backup and recovery procedures but does not provide offsite or independent disaster-recovery protection.
+
+Additional validation and documentation activities will be completed in the final implementation phase.
 
 ## Disclaimer
 
