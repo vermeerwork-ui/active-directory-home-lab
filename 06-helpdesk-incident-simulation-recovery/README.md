@@ -566,7 +566,7 @@ The WindowsImageBackup directory was retained, and the registered backup version
 
 **Successful File Recovery and Integrity Validation**
 
-![File Recovery and Integrity Validation](screenshots/10-file-recovery-integrity-validation.png)
+![File Recovery and Integrity Validation](screenshots/11-file-recovery-integrity-validation.png)
 
 ### Result
 
